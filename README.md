@@ -16,4 +16,4 @@
 - [دستورالعمل همکاری با ایجنت](phase1/AGENTS.md)
 - [آزمایش فرآیندی کوچک](phase1/experiment.md)
 - [گزارش کار با ایجنت](phase1/ai-log.md)
-- [قالب مرور فرآیند تیم ۱۰](phase1/review-of-team10.md)
+- [مرور فرآیند تیم ۱۰](phase1/review-of-team10.md)
